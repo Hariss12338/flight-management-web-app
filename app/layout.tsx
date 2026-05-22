@@ -9,6 +9,12 @@ import { AuthProvider } from '../context/AuthContext'
 export const metadata = {
   title: 'AeroSuite — Flight Management',
   description: 'Premium airline booking and management platform',
+  manifest: '/manifest.json',
+  appleWebApp: {
+    capable: true,
+    statusBarStyle: 'black-translucent',
+    title: 'AeroSuite',
+  },
 }
 
 export default function RootLayout({ children }: { children: ReactNode }) {

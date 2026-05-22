@@ -27,32 +27,111 @@ const flights = [
     origin: airportIds.DXB,
     destination: airportIds.LHR,
     departure_time: '2026-07-01T09:00:00Z',
-    arrival_time: '2026-07-01T14:00:00Z',
-    duration: 300,
-    capacity: 180,
+    arrival_time: '2026-07-01T14:30:00Z',
+    duration: 330,
+    capacity: 80,
+    price_economy: 299.00,
+    price_business: 699.00,
+    price_first: 1499.00
   },
   {
     id: '77777777-7777-7777-7777-777777777777',
+    airline_id: airlineId,
+    flight_number: 'SK102',
+    origin: airportIds.LHR,
+    destination: airportIds.DXB,
+    departure_time: '2026-07-01T16:30:00Z',
+    arrival_time: '2026-07-01T23:30:00Z',
+    duration: 300,
+    capacity: 80,
+    price_economy: 299.00,
+    price_business: 699.00,
+    price_first: 1499.00
+  },
+  {
+    id: '88888888-8888-8888-8888-888888888888',
     airline_id: airlineId,
     flight_number: 'SK205',
     origin: airportIds.LHR,
     destination: airportIds.JFK,
     departure_time: '2026-07-02T12:30:00Z',
-    arrival_time: '2026-07-02T19:00:00Z',
-    duration: 390,
-    capacity: 180,
+    arrival_time: '2026-07-02T20:30:00Z',
+    duration: 480,
+    capacity: 80,
+    price_economy: 399.00,
+    price_business: 899.00,
+    price_first: 1999.00
   },
   {
-    id: '88888888-8888-8888-8888-888888888888',
+    id: '99999999-8888-8888-8888-999999999999',
+    airline_id: airlineId,
+    flight_number: 'SK206',
+    origin: airportIds.JFK,
+    destination: airportIds.LHR,
+    departure_time: '2026-07-03T08:00:00Z',
+    arrival_time: '2026-07-03T15:30:00Z',
+    duration: 450,
+    capacity: 80,
+    price_economy: 399.00,
+    price_business: 899.00,
+    price_first: 1999.00
+  },
+  {
+    id: 'aaaaaaaa-8888-8888-8888-aaaaaaaaaaaa',
     airline_id: airlineId,
     flight_number: 'SK303',
     origin: airportIds.SIN,
     destination: airportIds.DXB,
-    departure_time: '2026-07-03T03:00:00Z',
-    arrival_time: '2026-07-03T09:30:00Z',
-    duration: 390,
-    capacity: 180,
+    departure_time: '2026-07-04T03:00:00Z',
+    arrival_time: '2026-07-04T10:30:00Z',
+    duration: 450,
+    capacity: 80,
+    price_economy: 279.00,
+    price_business: 599.00,
+    price_first: 1299.00
   },
+  {
+    id: 'bbbbbbbb-8888-8888-8888-bbbbbbbbbbbb',
+    airline_id: airlineId,
+    flight_number: 'SK304',
+    origin: airportIds.DXB,
+    destination: airportIds.SIN,
+    departure_time: '2026-07-05T22:00:00Z',
+    arrival_time: '2026-07-06T05:30:00Z',
+    duration: 450,
+    capacity: 80,
+    price_economy: 279.00,
+    price_business: 599.00,
+    price_first: 1299.00
+  },
+  {
+    id: 'cccccccc-8888-8888-8888-cccccccccccc',
+    airline_id: airlineId,
+    flight_number: 'SK401',
+    origin: airportIds.SIN,
+    destination: airportIds.JFK,
+    departure_time: '2026-07-06T14:00:00Z',
+    arrival_time: '2026-07-06T23:30:00Z',
+    duration: 570,
+    capacity: 80,
+    price_economy: 499.00,
+    price_business: 1199.00,
+    price_first: 2499.00
+  },
+  {
+    id: 'dddddddd-8888-8888-8888-dddddddddddd',
+    airline_id: airlineId,
+    flight_number: 'SK402',
+    origin: airportIds.JFK,
+    destination: airportIds.SIN,
+    departure_time: '2026-07-07T23:30:00Z',
+    arrival_time: '2026-07-08T09:00:00Z',
+    duration: 570,
+    capacity: 80,
+    price_economy: 499.00,
+    price_business: 1199.00,
+    price_first: 2499.00
+  }
 ]
 
 const destinations = [
@@ -63,7 +142,7 @@ const destinations = [
     city: 'Dubai',
     country: 'United Arab Emirates',
     description: 'Luxury travel gateways and desert escapes.',
-    image_url: 'https://images.unsplash.com/photo-1491553895911-0055eca6402d',
+    image_url: 'https://images.unsplash.com/photo-1512453979798-5ea266f8880c',
   },
   {
     id: 'aaaaaaaa-aaaa-aaaa-aaaa-aaaaaaaaaaaa',
@@ -72,7 +151,7 @@ const destinations = [
     city: 'London',
     country: 'United Kingdom',
     description: 'Historic hubs, refined lounges, and premium service.',
-    image_url: 'https://images.unsplash.com/photo-1502602898657-3e91760cbb34',
+    image_url: 'https://images.unsplash.com/photo-1513635269975-59663e0ac1ad',
   },
   {
     id: 'bbbbbbbb-bbbb-bbbb-bbbb-bbbbbbbbbbbb',
@@ -81,8 +160,17 @@ const destinations = [
     city: 'Singapore',
     country: 'Singapore',
     description: 'Ionic skyline arrival points and first-class hospitality.',
-    image_url: 'https://images.unsplash.com/photo-1500534314209-a25ddb2bd429',
+    image_url: 'https://images.unsplash.com/photo-1525625293386-3f8f99389edd',
   },
+  {
+    id: 'cccccccc-cccc-cccc-cccc-cccccccccccc',
+    name: 'New York',
+    code: 'JFK',
+    city: 'New York',
+    country: 'United States',
+    description: 'Bustling metropolis, soaring skyscrapers, and world-class flight corridors.',
+    image_url: 'https://images.unsplash.com/photo-1496442226666-8d4d0e62e6e9',
+  }
 ]
 
 async function getAuthUserIdByEmail(client, email) {
@@ -138,15 +226,29 @@ async function upsertAdminProfile(client, authUserId) {
 }
 
 async function seedSeats(client, flightId) {
-  const seatRows = [1, 2, 3, 4, 5]
-  const seatCols = ['A', 'B', 'C', 'D']
+  // First Class: rows 1-2, cols A-D (4 seats/row) = 8 seats
+  // Business Class: rows 3-5, cols A-D (4 seats/row) = 12 seats
+  // Economy Class: rows 6-15, cols A-F (6 seats/row) = 60 seats
   const inserts = []
 
-  for (const row of seatRows) {
-    for (const col of seatCols) {
-      const seatNumber = `${row}${col}`
-      const seatClass = row <= 2 ? 'Business' : 'Economy'
-      inserts.push([flightId, row, col, seatClass, seatNumber])
+  // First class
+  for (let r = 1; r <= 2; r++) {
+    for (const c of ['A', 'B', 'C', 'D']) {
+      inserts.push([flightId, r, c, 'First', `${r}${c}`])
+    }
+  }
+
+  // Business class
+  for (let r = 3; r <= 5; r++) {
+    for (const c of ['A', 'B', 'C', 'D']) {
+      inserts.push([flightId, r, c, 'Business', `${r}${c}`])
+    }
+  }
+
+  // Economy class
+  for (let r = 6; r <= 15; r++) {
+    for (const c of ['A', 'B', 'C', 'D', 'E', 'F']) {
+      inserts.push([flightId, r, c, 'Economy', `${r}${c}`])
     }
   }
 
@@ -155,7 +257,7 @@ async function seedSeats(client, flightId) {
       `
         insert into seats (flight_id, row, col, class, seat_number)
         values ($1, $2, $3, $4, $5)
-        on conflict do nothing
+        on conflict (flight_id, seat_number) do nothing
       `,
       seat,
     )
@@ -180,7 +282,7 @@ async function run() {
       insert into airlines (id, name, code, logo_url)
       values ($1, $2, $3, $4)
       on conflict (id) do nothing
-    `, [airlineId, 'Skyward Airways', 'SK', 'https://images.unsplash.com/photo-1500530855697-b586d89ba3ee'])
+    `, [airlineId, 'Skyward Airways', 'SK', 'https://images.unsplash.com/photo-1436491865332-7a61a109cc05'])
 
     await client.query(`
       insert into airports (id, iata, name, city, country, lat, lon)
@@ -205,8 +307,8 @@ async function run() {
 
     for (const flight of flights) {
       await client.query(`
-        insert into flights (id, airline_id, flight_number, origin, destination, departure_time, arrival_time, duration, capacity)
-        values ($1, $2, $3, $4, $5, $6, $7, $8, $9)
+        insert into flights (id, airline_id, flight_number, origin, destination, departure_time, arrival_time, duration, capacity, price_economy, price_business, price_first)
+        values ($1, $2, $3, $4, $5, $6, $7, $8, $9, $10, $11, $12)
         on conflict (id) do nothing
       `, [
         flight.id,
@@ -218,6 +320,9 @@ async function run() {
         flight.arrival_time,
         flight.duration,
         flight.capacity,
+        flight.price_economy,
+        flight.price_business,
+        flight.price_first,
       ])
 
       await seedSeats(client, flight.id)

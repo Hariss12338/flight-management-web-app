@@ -13,6 +13,9 @@ export interface Flight {
   duration: number | null
   capacity: number
   created_at: string
+  price_economy?: number
+  price_business?: number
+  price_first?: number
   airline?: Airline
   originAirport?: Airport
   destinationAirport?: Airport
@@ -43,8 +46,8 @@ export async function searchFlights(params: FlightSearchParams): Promise<Flight[
         originAirport:airports!flights_origin_fkey(*),
         destinationAirport:airports!flights_destination_fkey(*)
       `)
-      .eq('origin_id', params.origin)
-      .eq('destination_id', params.destination)
+      .eq('origin', params.origin)
+      .eq('destination', params.destination)
       .gte('departure_time', dayStart)
       .lte('departure_time', dayEnd)
       .order('departure_time', { ascending: true })

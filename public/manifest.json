@@ -1,0 +1,24 @@
+{
+  "name": "AeroSuite Flight Management",
+  "short_name": "AeroSuite",
+  "description": "Premium airline booking and real-time management platform",
+  "start_url": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0a0e1a",
+  "theme_color": "#0a0e1a",
+  "icons": [
+    {
+      "src": "https://img.icons8.com/neon-blue/192/000000/airplane.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "https://img.icons8.com/neon-blue/512/000000/airplane.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
